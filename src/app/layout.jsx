@@ -1,90 +1,151 @@
-import { Outfit } from "next/font/google";
 import "./globals.css";
-
-const outfit = Outfit({
-  subsets: ["latin"],
-  display: "swap",
-});
+import SmoothScroll from "@/components/common/SmoothScroll";
+import { studioInfo } from "@/data/studio";
 
 export const metadata = {
+  metadataBase: new URL("https://kimayainteriors.com"),
   title: {
-    default: "Kimaya Interiors | Luxury Interior Design in Malad West, Mumbai",
+    default: "Kimaya Interiors | Luxury Interior Design Studio Malad Mumbai",
     template: "%s | Kimaya Interiors",
   },
   description:
-    "Kimaya Interiors specializes in premium, modern, and minimal residential and commercial interior design in Malad West, Mumbai. Crafting timeless spaces since 2025.",
+    "Kimaya Interiors is an editorial interior architecture and turnkey execution studio based in Malad West, Mumbai. Specializing in luxury penthouses, 3BHK/4BHK residences, and bespoke millwork since 2025.",
   keywords: [
     "Interior Designer in Malad",
+    "Interior Designer in Malad West",
     "Luxury Home Decor Mumbai",
     "Kimaya Interiors",
+    "Turnkey Interior Contractor Mumbai",
     "Modern Office Design Malad",
     "Residential Interior Design Mumbai",
+    "Penthouse Interior Design Mumbai",
+    "Oberoi Sky City Interior",
+    "Palm Spring Malad Interior",
+    "Chirag Vaibhav Rane",
   ],
-  authors: [{ name: "Chirag Vaibhav Rane" }],
-  creator: "Chirag Vaibhav Rane",
+  authors: [{ name: "Chirag Vaibhav Rane", url: "https://kimayainteriors.com" }],
+  creator: "Kimaya Interiors",
+  publisher: "Kimaya Interiors",
+  formatDetection: {
+    email: true,
+    address: true,
+    telephone: true,
+  },
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Kimaya Interiors | Timeless Spaces Crafted for You",
-    description: "Premium interior design studio based in Malad, Mumbai.",
-    url: "https://kimayainteriors.com", // Replace with actual domain
+    description:
+      "Editorial interior architecture and turnkey execution studio based in Malad West, Mumbai. 60% visual luxury, 100% on-time delivery.",
+    url: "https://kimayainteriors.com",
     siteName: "Kimaya Interiors",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/livingroom2.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Kimaya Interiors Luxury Penthouse Mumbai",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kimaya Interiors | Luxury Interior Design in Malad Mumbai",
+    description:
+      "Bespoke sanctuaries and turnkey interior design in Malad West, Mumbai.",
+    images: ["/livingroom2.jpeg"],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  icons: {
+    icon: "/logo.jpg",
+    apple: "/logo.jpg",
   },
 };
 
 export default function RootLayout({ children }) {
-  // Structured Data for Local Business
+  // Enhanced Structured Data for Local Business & Interior Design Studio
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "InteriorDesign",
+    "@type": "HomeAndConstructionBusiness",
+    additionalType: "https://schema.org/InteriorDesign",
     name: "Kimaya Interiors",
-    image: "https://kimayainteriors.com/hero-image.jpg", // Replace with your showcase1.jpeg path
+    alternateName: "Kimaya Interior Design Studio",
+    image: "https://kimayainteriors.com/livingroom2.jpeg",
+    logo: "https://kimayainteriors.com/logo.jpg",
     "@id": "https://kimayainteriors.com",
     url: "https://kimayainteriors.com",
-    telephone: "+918879923775",
+    telephone: studioInfo.phone,
+    email: studioInfo.email,
+    priceRange: "₹₹₹₹",
+    currenciesAccepted: "INR",
+    paymentAccepted: "Cash, Credit Card, Bank Transfer, Cheque",
     address: {
       "@type": "PostalAddress",
-      streetAddress:
-        "1st Floor, Above Khazana, Opposite to Meghsons Daaruwala compound, Marve Road",
+      streetAddress: studioInfo.address.line1,
       addressLocality: "Malad West",
-      addressRegion: "Mumbai",
-      postalCode: "400064",
+      addressRegion: "Maharashtra",
+      postalCode: studioInfo.address.postalCode,
       addressCountry: "IN",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 19.1861, // Exact Malad West coordinates help SEO
-      longitude: 72.8485,
+      latitude: studioInfo.coordinates.lat,
+      longitude: studioInfo.coordinates.lng,
     },
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-      ],
-      opens: "09:00",
-      closes: "20:00",
-    },
+    areaServed: [
+      { "@type": "Place", name: "Malad West" },
+      { "@type": "Place", name: "Malad East" },
+      { "@type": "Place", name: "Borivali" },
+      { "@type": "Place", name: "Kandivali" },
+      { "@type": "Place", name: "Goregaon" },
+      { "@type": "Place", name: "Andheri" },
+      { "@type": "Place", name: "Bandra" },
+      { "@type": "Place", name: "Juhu" },
+      { "@type": "Place", name: "Mumbai" },
+    ],
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+        ],
+        opens: "10:00",
+        closes: "20:00",
+      },
+    ],
+    sameAs: [
+      studioInfo.instagram,
+    ],
   };
 
   return (
-    <html lang="en" className={`${outfit.className} scroll-smooth`}>
+    <html lang="en" className="scroll-smooth">
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="antialiased bg-white text-zinc-950">
-        <main>{children}</main>
+      <body className="antialiased bg-[#f7f6f2] text-zinc-950 font-sans selection:bg-[#c5a059] selection:text-black">
+        <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
   );

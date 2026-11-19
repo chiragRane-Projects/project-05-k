@@ -2,35 +2,35 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-const Marquee = () => {
-  const words = [
-    "Premium Design",
-    "Elegance Personified",
-    "Modern Living",
-    "Bespoke Furniture",
-  ];
+const keywords = [
+  "Bespoke Millwork",
+  "Turnkey Execution",
+  "Italian Statuario Stone",
+  "Acoustic Architecture",
+  "Circadian Illumination",
+  "Vastu Harmonization",
+  "Malad West • Mumbai",
+  "Private Penthouses",
+  "Artisan Detailing",
+];
 
+export default function Marquee() {
   return (
-    <div className="bg-white py-12 overflow-hidden flex whitespace-nowrap border-y border-zinc-200">
+    <div className="bg-[#0e0e11] py-8 overflow-hidden flex whitespace-nowrap border-y border-white/10 select-none">
       <motion.div
-        animate={{ x: [0, -1000] }}
-        transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
-        className="flex gap-20 items-center"
+        animate={{ x: ["0%", "-50%"] }}
+        transition={{ repeat: Infinity, duration: 25, ease: "linear" }}
+        className="flex gap-12 items-center text-white"
       >
-        {Array(10)
-          .fill(words)
-          .flat()
-          .map((word, i) => (
-            <span
-              key={i}
-              className="text-black text-6xl md:text-8xl font-bold uppercase tracking-tighter"
-            >
-              {word} •
+        {[...keywords, ...keywords, ...keywords].map((item, i) => (
+          <div key={i} className="flex items-center gap-12">
+            <span className="text-xl md:text-2xl font-light tracking-[0.2em] uppercase text-zinc-300">
+              {item}
             </span>
-          ))}
+            <span className="w-1.5 h-1.5 rounded-full bg-[#c5a059]" />
+          </div>
+        ))}
       </motion.div>
     </div>
   );
-};
-
-export default Marquee;
+}
