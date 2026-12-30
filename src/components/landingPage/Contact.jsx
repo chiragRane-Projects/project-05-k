@@ -252,7 +252,7 @@ export default function Contact() {
             </button>
 
             <p className="text-[11px] text-zinc-500 text-center font-light">
-              Direct connection with Principal Designer Chirag Vaibhav Rane. No spam guaranteed.
+              Direct connection with Principal Designer {studioInfo.founder}. No spam guaranteed.
             </p>
           </form>
         </div>

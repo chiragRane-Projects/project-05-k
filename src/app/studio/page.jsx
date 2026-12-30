@@ -37,7 +37,7 @@ export default function StudioPage() {
             </div>
             <div className="lg:col-span-7 flex flex-col gap-6 text-zinc-600 font-light text-base leading-relaxed">
               <p>
-                Founded in 2025 by Principal Designer Chirag Vaibhav Rane, Kimaya Interiors was established in Malad West to bridge the gap between high-concept European minimalism and the functional realities of Mumbai high-rise living.
+                Founded in 2025 by Principal Designer {studioInfo.founder}, Kimaya Interiors was established in Malad West to bridge the gap between high-concept European minimalism and the functional realities of Mumbai high-rise living.
               </p>
               <p>
                 Too often, luxury in India is synonymous with excessive gilt, reflective surfaces, and chaotic ornamentation. We advocate for the opposite: calm horizontal planes, honest materials that breathe, and meticulous lighting that flatters both space and inhabitant.

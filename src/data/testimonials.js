@@ -17,7 +17,7 @@ export const testimonials = [
     project: "Luxury 3BHK Residence",
     rating: 5,
     quote:
-      "Working with Chirag and the Kimaya team was the best decision we made for our home. The Japandi-inspired warm minimalist aesthetic made our 2,200 sq.ft apartment feel double its size. Delivered on the exact committed week!",
+      "Working with Hrudayraj and the Kimaya team was the best decision we made for our home. The Japandi-inspired warm minimalist aesthetic made our 2,200 sq.ft apartment feel double its size. Delivered on the exact committed week!",
     image: "/bedroom1.jpeg",
     year: "2025"
   },

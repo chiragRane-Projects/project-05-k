@@ -21,9 +21,9 @@ export const metadata = {
     "Penthouse Interior Design Mumbai",
     "Oberoi Sky City Interior",
     "Palm Spring Malad Interior",
-    "Chirag Vaibhav Rane",
+    "Hrudayraj Sangle",
   ],
-  authors: [{ name: "Chirag Vaibhav Rane", url: "https://kimayainteriors.com" }],
+  authors: [{ name: "Hrudayraj Sangle", url: "https://kimayainteriors.com" }],
   creator: "Kimaya Interiors",
   publisher: "Kimaya Interiors",
   formatDetection: {

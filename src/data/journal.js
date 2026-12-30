@@ -24,7 +24,7 @@ export const journalArticles = [
     excerpt:
       "Why cold glossy surfaces are being replaced by tactile open-pore stone, ribbed woodwork, and earthy organic patinas in luxury Mumbai homes.",
     coverImage: "/dining1.jpeg",
-    author: "Chirag Vaibhav Rane",
+    author: "Hrudayraj Sangle",
     content: [
       "For years, high-gloss polyurethane and reflective tiles dominated luxury Indian apartment interiors. Today, discerning homeowners are pivoting toward honest, tactile materiality that ages with grace.",
       "Honed Roman travertine, filled with warm beige resin or left with natural porous pockets, brings earthy gravitas to dining tables and entryway consoles. When juxtaposed against warm vertical fluted walnut or oak, it creates a tactile rhythm that invites touch.",

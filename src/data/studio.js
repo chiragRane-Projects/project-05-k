@@ -2,7 +2,7 @@ export const studioInfo = {
   name: "Kimaya Interiors",
   legalName: "Kimaya Interior Design Studio",
   tagline: "Timeless Interiors. Crafted for You.",
-  founder: "Chirag Vaibhav Rane",
+  founder: "Hrudayraj Sangle",
   role: "Principal Architect & Design Director",
   establishedYear: "2025",
   phone: "+91 88799 23775",
